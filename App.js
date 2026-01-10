@@ -303,7 +303,7 @@ h3.innerHTML += `</br></br><span> ${positiveNums}</span>`;
 
 
 // 13. Use filter() to get names longer than 4 characters: ["Joe", "Elizabeth", "Tom", "Anna"].
-const nameList = ["Joe", "Elizabeth", "Tom", "Anna"];
+const nameList = ["M.Amad", "Saif", "Aftab", "Irfan"];
 const longNames = nameList.filter(name => name.length > 4);
 console.log(longNames); 
 h3.innerHTML += `</br></br><span> ${longNames}</span>`;
